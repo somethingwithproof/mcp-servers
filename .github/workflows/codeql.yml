@@ -23,3 +23,4 @@ jobs:
     uses: somethingwithproof/.github/.github/workflows/codeql.yml@9bda870c0fdbdbd1d42bb46ca1d8e76ffc43b6ce  # main
     with:
       languages: '["javascript-typescript", "python"]'
+      timeout-minutes: 60
